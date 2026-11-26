@@ -1,0 +1,37 @@
+def recursion(n=0): 
+    n += 1 
+    print(f"Ritter der Tafelrunde {n}")
+    recursion(n) # Keine Abbruchbedingung
+recursion()
+# recursion limit 999 / 1000
+
+#●
+#●
+#●
+#Ritter der Tafelrunde 997
+#Ritter der Tafelrunde 998
+#Ritter der Tafelrunde 999
+#Traceback (most recent call last):
+#  File "c:\Users\jetic\Desktop\programieren\Programmieren-Uni\programieren\projekte\recursionTest", line5, in <module>
+#    recursion()
+#    ~~~~~~~~~^^
+#  File "c:\Users\jetic\Desktop\programieren\Programmieren-Uni\programieren\projekte\recursionTest", line4, in recursion
+#    recursion(n) # Keine Abbruchbedingung
+#    ~~~~~~~~~^^^
+#  File "c:\Users\jetic\Desktop\programieren\Programmieren-Uni\programieren\projekte\recursionTest", line4, in recursion
+#    recursion(n) # Keine Abbruchbedingung
+#    ~~~~~~~~~^^^
+#  File "c:\Users\jetic\Desktop\programieren\Programmieren-Uni\programieren\projekte\recursionTest", line4, in recursion
+#    recursion(n) # Keine Abbruchbedingung
+#    ~~~~~~~~~^^^
+#  [Previous line repeated 996 more times]
+#RecursionError: maximum recursion depth exceeded
+#⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀       ⠀⠀⠀⢀⡀⠀⠀⠀⠀
+#⠀⠀⠀  ⠀ ⢀⡴⣆⠀⠀⠀⠀⠀⣠⡀ ᶻ 𝗓 𐰁 .ᐟ ⣼⣿⡗⠀⠀⠀⠀
+#⠀  ⠀ ⠀⣠⠟⠀⠘⠷⠶⠶⠶⠾⠉⢳⡄⠀⠀⠀⠀⠀⣧⣿⠀⠀⠀⠀⠀
+#⠀  ⠀⣰⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣤⣤⣤⣤⣤⣿⢿⣄⠀⠀⠀⠀
+#⠀  ⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⠀⠀⠀⠀⠀⠀⠙⣷⡴⠶⣦
+#⠀  ⠀⢱⡀⠀⠉⠉⠀⠀⠀⠀⠛⠃⠀⢠⡟⠀⠀⠀⢀⣀⣠⣤⠿⠞⠛⠋
+# ⣠⠾⠋⠙⣶⣤⣤⣤⣤⣤⣀⣠⣤⣾⣿⠴⠶⠚⠋⠉⠁⠀⠀⠀⠀⠀⠀
+# ⠛⠒⠛⠉⠉⠀⠀⠀⣴⠟⢃⡴⠛⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+#⠀  ⠀⠀⠀⠀⠀⠀⠀⠛⠛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
